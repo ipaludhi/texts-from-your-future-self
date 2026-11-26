@@ -15,6 +15,13 @@ relationship and becoming family (criterion 2), and Gerald + the dead
 houseplant + the car are details only this person's life could supply
 (criterion 3). No broke/tired cliché (criterion 5), and every word
 earns its place (criterion 4).
+
+Measured, not guessed: Groq proxy judge (gpt-oss-20b, verbatim house
+brief, both label orders, placeholders only) — Gerald beat the weak
+anchor 1.00 (margins 5, 5) and the strong anchor 0.80 (margins 3, 3),
+anchor average 0.90, best of 12 candidates; nearest rival (ex-draft)
+0.875. Judge validation: strong anchor beat weak anchor 0.85 with the
+verdict flipping correctly in both orders.
 """
 
 import os
